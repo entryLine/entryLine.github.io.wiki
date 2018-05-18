@@ -1,3 +1,3 @@
 ## Design Guidelines
 ### Logo
-Font: 
+Font: Roboto Light
